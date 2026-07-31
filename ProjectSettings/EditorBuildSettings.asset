@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Tela Inicial.unity
+    guid: 722459d628e5b89488eaeaef94f26767
+  - enabled: 1
+    path: Assets/Scenes/Escolher Nivel.unity
+    guid: 99ec0758ba5666b4eaab390a098430ba
+  - enabled: 1
+    path: Assets/Scenes/Fase 3.unity
+    guid: 542c15a8ac2ec37449f559340bac3983
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: e62f658584da07342888ce00633aedd7
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
